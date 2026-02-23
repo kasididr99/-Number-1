@@ -1,0 +1,63 @@
+*{  
+    margin: 0;  
+    padding: 0;  
+    box-sizing: border-box;
+}
+ body {
+  background: 
+    url("img/พื้นหลัง19.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  margin-bottom: 80px;
+}
+div.name{
+    display: flex;
+    margin: auto;
+    justify-content: center; 
+    margin-top: 40px; 
+    color: rgb(33, 118, 54);
+    font-size: 35px;
+    margin-bottom: 100px;
+}
+ .pet img{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 60px;
+    margin-left: 70px;
+}
+
+/* กล่องรวมทั้งหมด */
+.pet{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr); /* แถวละ 3 */
+  gap:40px;
+  max-width:1000px;
+  margin:auto;
+}
+
+/* กล่องแต่ละรูป */
+.person{
+  text-align:center;
+}
+
+/* รูป */
+.person img{
+  width:150px;
+  height:150px;
+  border-radius:50%;
+  object-fit:cover;
+  cursor:pointer;
+}
+
+/* ข้อมูลใต้รูป */
+.info{
+  display:none;
+  margin-top:10px;
+  background:rgb(123, 120, 120);
+  padding:8px;
+  border-radius:10px;
+}
